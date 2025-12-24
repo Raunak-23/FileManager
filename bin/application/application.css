@@ -1,0 +1,27 @@
+.root{
+	
+}
+
+.button{
+	-fx-background-color: #4a90e2;
+	-fx-text-fill:"white";
+	-fx-background-radius:50;
+	-fx-cursor: hand;
+	-fx-transition: all 0.2s ease-in-out;
+}
+.button:hover {
+    -fx-background-color: #5dade2;
+    -fx-transform: scale(1.05);
+    -fx-translate-y: -3px;
+    -fx-box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.button:pressed {
+    -fx-background-color: #2980b9; /* Darker blue when pressed */
+    -fx-translate-y: 0; /* Returns to original position */
+    -fx-transform: scale(1); /* Shrinks back to normal size */
+}
+
+.search-box{
+	
+}
